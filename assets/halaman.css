@@ -14,5 +14,5 @@ main a.tb{color:var(--n);background:#fff}main a.tb.u{background:var(--n);color:#
 .kepala{background:var(--m);padding-block:clamp(36px,5vw,64px)}.kepala p{margin-top:14px;font-size:19px}
 .isi{display:grid;gap:18px;max-width:68ch}.isi h2{margin-top:26px}.isi h3{margin-top:12px}.isi ul,.isi ol{padding-left:22px;display:grid;gap:8px}
 .catat{font-size:15.5px;color:var(--a);line-height:1.5}.b.n .catat{color:#b9c7da}
-table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 10px 11px 0;border-bottom:1px solid var(--g);vertical-align:top;line-height:1.4}th{font-weight:600;color:var(--n)}td.k2,th.k2{text-align:right;white-space:nowrap;padding-right:0}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 10px 11px 0;border-bottom:1px solid var(--g);vertical-align:top;line-height:1.4}th{font-weight:600;color:var(--n)}td.k2,th.k2{text-align:right;white-space:nowrap;padding-right:0;padding-left:12px}@media(max-width:480px){table{font-size:16px}th.k2{white-space:normal}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

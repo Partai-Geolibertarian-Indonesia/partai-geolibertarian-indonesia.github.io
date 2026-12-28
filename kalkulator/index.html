@@ -97,7 +97,7 @@ details>div{padding:4px 0 6px}
         <div class="f"><label for="pbb">Semua PBB yang kamu bayar setahun</label><div class="rp"><span>Rp</span><input id="pbb" inputmode="numeric" autocomplete="off"></div><small>Termasuk PBB rumah utama. PBB dilebur ke LVT.</small></div>
       </div></details>
       <details id="dAsumsi" style="border-bottom:1.5px solid var(--line)"><summary>Ubah asumsi</summary><div>
-        <div class="f"><label for="lolos">Harga turun sebesar <b id="lolosT"></b> dari PPN yang dihapus</label><input type="range" id="lolos" min="0" max="100" step="5"><small>Penjual belum tentu menurunkan harga penuh. Di Jerman pada 2020, sekitar 70% potongan PPN sampai ke pembeli.</small></div>
+        <div class="f"><label for="lolos">Harga turun sebesar <b id="lolosT"></b> dari PPN yang dihapus</label><input type="range" id="lolos" min="0" max="100" step="5"><small>Di Jerman pada 2020, sekitar 70% potongan PPN langsung sampai ke pembeli. Kami memakai angka itu.</small></div>
         <div class="f"><span class="lg">Tarif LVT, dari sewa tanah</span><div class="seg" id="tau" role="group" aria-label="Tarif LVT"><button type="button" data-v="60">60%, tahun ke-8</button><button type="button" data-v="80">80%, paling tinggi</button></div></div>
         <label class="ck f"><input type="checkbox" id="thr"><span>Hitung THR satu bulan gaji</span></label>
       </div></details>
@@ -150,7 +150,7 @@ details>div{padding:4px 0 6px}
   <p class="l">Uang yang kembali padamu tiap tahun, dalam juta rupiah. Tahun ke-1 dihitung sejak PGI memimpin eksekutif dan legislatif.</p>
   <div class="cols" id="cols" role="img"></div>
   <div class="yrs" id="yrs" aria-hidden="true"></div>
-  <div class="key"><p><b>Tahun ke-4</b>PPN menjadi 0% di skenario dasar.</p><p><b>Sekitar tahun ke-8</b>PPh pekerja dan UMKM menjadi 0%. Peluangnya 58% tercapai di tahun ke-10.</p><p><b>Rem otomatis</b>Kalau uang negara belum cukup, pajak turun lebih pelan. Jadwal ini simulasi.</p></div>
+  <div class="key"><p><b>Tahun ke-4</b>PPN menjadi 0% di skenario dasar.</p><p><b>Sekitar tahun ke-8</b>PPh pekerja dan UMKM menjadi 0%. Paling lambat tahun ke-15 pada 94% kemungkinan.</p><p><b>Kas negara tetap sehat</b>Pajak lama turun seiring masuknya LVT dan royalti. Jadwalnya dari simulasi PGI.</p></div>
 </div></section>
 
 <style>
@@ -162,8 +162,8 @@ details>div{padding:4px 0 6px}
 .lim li b{display:block}
 </style>
 <section class="band lim"><div class="in g2">
-  <div><h2>Yang belum masuk hitungan</h2><ul>
-    <li><b>Harga BBM, listrik, dan elpiji</b>Subsidi barang diganti dividen tunai, jadi harganya bisa naik. Ini mengurangi uang yang kembali.</li>
+  <div><h2>Yang bisa mengubah hasilmu</h2><ul>
+    <li><b>Harga BBM, listrik, dan elpiji</b>Subsidi barang diganti dividen tunai untuk warga rentan, dan harga energi mengikuti pasar. Kenaikannya belum dihitung di struk ini.</li>
     <li><b>Dividen dan voucher</b>Untuk warga rentan ada dividen tunai dan voucher sekolah serta kesehatan. Ini menambah yang kamu terima.</li>
     <li><b>Aturan pajak 2027</b>Pemerintah berencana menaikkan batas gaji bebas pajak (PTKP), tetapi angkanya belum terbit. Kalau naik, PPh-mu sekarang ikut turun.</li>
     <li><b>Iuran JHT dan pensiun</b>Belum dikurangkan dari gaji, jadi PPh aslimu bisa sedikit lebih kecil.</li>
@@ -193,14 +193,14 @@ details>div{padding:4px 0 6px}
 </style>
 <style>@media(max-width:859px){.s-kaki{padding-bottom:112px}}</style><div class="band go"><div class="in">
   <h2>Mau lihat hitungan negaranya?</h2>
-  <div class="lk"><a href="/agenda/"><b>Baca Agenda PGI</b><span>Pajak, belanja negara, dividen, Geo-Waqf, dan risikonya</span></a><a href="https://www.instagram.com/geolibertarian.id/" target="_blank" rel="noopener"><b>@geolibertarian.id</b><span>Tanya atau bantah lewat DM</span></a></div>
-  <p class="ft">Perkiraan untuk bahan diskusi, bukan hitungan pajak resmi. Angka yang kamu ketik hanya dihitung di HP atau komputermu dan tidak dikirim ke PGI. PGI adalah partai dalam pembentukan yang sedang menghimpun calon pendiri. Aturan pajak per 26 Desember 2026.</p>
+  <div class="lk"><a href="/agenda/"><b>Baca Agenda PGI</b><span>Peta jalan 15 tahun menuju PPh 0% dan PPN 0%</span></a><a href="https://www.instagram.com/geolibertarian.id/" target="_blank" rel="noopener"><b>@geolibertarian.id</b><span>Ngobrol dan bergabung lewat DM</span></a></div>
+  <p class="ft">Simulasi kebijakan PGI. Untuk lapor pajak, pakai hitungan resmi DJP. Angka yang kamu ketik dihitung di HP atau komputermu sendiri. Aturan pajak per 26 Desember 2026.</p>
 </div></div>
-<footer class="s-kaki"><div><div class="s-kol"><div class="s-id"><img src="/assets/lambang.webp" width="658" height="582" alt="Lambang PGI: obor emas di atas gunung hijau"><p>Birokrasi ringkas, ekonomi bebas, rakyat sejahtera.</p><p>PGI adalah partai dalam pembentukan. PGI belum berbadan hukum dan belum menjadi peserta pemilu.</p></div>
+<footer class="s-kaki"><div><div class="s-kol"><div class="s-id"><img src="/assets/lambang.webp" width="658" height="582" alt="Lambang PGI: obor emas di atas gunung hijau"><p>Birokrasi ringkas, ekonomi bebas, rakyat sejahtera.</p><p>Partai dalam pembentukan, menuju partai berbadan hukum dan peserta pemilu.</p></div>
 <div><h2>Partai</h2><a href="/tentang/">Tentang PGI</a><a href="/deklarasi/">Deklarasi</a><a href="/kebijakan/">Kebijakan</a><a href="/tanya-jawab/">Tanya jawab</a></div>
 <div><h2>Coba sendiri</h2><a href="/kalkulator/">Kalkulator Pajak PGI</a><a href="/gim/">Gim Satu hidup, dua aturan</a><a href="/agenda/">Agenda PGI</a></div>
 <div><h2>Hubungi</h2><a href="/gabung/">Cara bergabung</a><a href="/kabar/">Kabar</a><a href="https://www.instagram.com/geolibertarian.id/" target="_blank" rel="noopener">@geolibertarian.id</a></div></div>
-<p class="s-hak">Situs ini tidak memasang pelacak, tidak meminta data pribadi, dan tidak menerima sumbangan. <a href="/tentang/#privasi" style="color:#fff">Soal privasi</a></p></div></footer>
+<p class="s-hak">Situs ini bebas pelacak dan tidak meminta data pribadi. <a href="/tentang/#privasi" style="color:#fff">Privasimu</a></p></div></footer>
 <script src="/assets/pgi.js"></script>
 <a class="bar" id="bar" href="#slip"><span id="barL"></span><b id="barA"></b></a>
 
@@ -238,12 +238,12 @@ function draw(){
   $('fGaji').hidden=$('fStatus').hidden=s.src!=='gaji';$('fOmzet').hidden=s.src!=='usaha';$('fDtp').hidden=s.gaji>10*J;
   $('umkm').textContent=c.pph===null?'Omzetmu di atas Rp4,8 miliar setahun. Pajaknya dihitung dari laba, jadi PPh-nya tidak dihitung di sini.':'UMKM perorangan: PPh 0,5% dari omzet di atas Rp500 juta setahun.';
   $('now').innerHTML=(s.src!=='belum'?row('PPh',c.pph===null?'tidak dihitung':rp(c.pph*k)):'')+row('PPN di harga belanja',rp(c.ppn*k))+(c.pbb?row('PBB',rp(c.pbb*k)):'')+row('Jumlah',rp(c.now*k),1);
-  $('then').innerHTML=(s.src!=='belum'?row('PPh','Rp0'):'')+row('PPN','Rp0')+(c.lvt?row(s.tanah?'LVT tanah lain':'LVT sawah di atas 2 ha',rp(c.lvt*k)):row(s.luas?'LVT rumah dan sawah':'LVT rumah utama','Rp0'))+row('Harga yang belum turun',rp(c.tahan*k))+row('Jumlah',rp(c.then*k),1);
+  $('then').innerHTML=(s.src!=='belum'?row('PPh','Rp0'):'')+row('PPN','Rp0')+(c.lvt?row(s.tanah?'LVT tanah lain':'LVT sawah di atas 2 ha',rp(c.lvt*k)):row(s.luas?'LVT rumah dan sawah':'LVT rumah utama','Rp0'))+row('PPN yang masih di harga',rp(c.tahan*k))+row('Jumlah',rp(c.then*k),1);
   $('back').className='back'+(up?'':' neg');
   $('backL').textContent=(up?'Kembali ke kamu ':'Kamu bayar lebih ')+w;
   $('amt').textContent=big(c.back*k);
   const hari=c.inc&&s.src==='gaji'?Math.round(c.back/(c.inc/(s.thr?13:12))*22):0;
-  $('note').textContent=!up&&!s.tanah&&s.luas>2?'Yang kena hanya kelebihan di atas dua hektare. Dividen kerja untuk keluarga rentan belum dihitung di sini.':!up?'Tanah selain rumah utama kena LVT, dipakai atau tidak. Tanahnya perlu disewakan, dipakai usaha, atau dijual ke yang mau memakai.':s.src==='belum'?'Belum punya gaji pun kamu sudah membayar pajak setiap kali belanja.':hari>0?`Setara ${hari} hari kerja setahun yang hasilnya kembali kamu pegang.`:s.src==='usaha'&&c.ppn>(c.pph||0)?'Yang paling banyak kembali datang dari PPN di harga belanjamu, bukan dari PPh usaha.':'Pajakmu sekarang sudah kecil, jadi kembaliannya juga kecil.';
+  $('note').textContent=!up&&!s.tanah&&s.luas>2?'Yang kena hanya kelebihan di atas dua hektare. Dividen kerja untuk keluarga rentan belum dihitung di sini.':!up?'Tanah selain rumah utama kena LVT, dan bangunan di atasnya bebas. Sewakan, pakai untuk usaha, atau jual ke yang mau memakai supaya tanahnya menghasilkan.':s.src==='belum'?'Belum bergaji pun kamu sudah membayar pajak setiap kali belanja. Di agenda PGI, uang ini kembali ke sakumu.':hari>0?`Setara ${hari} hari kerja setahun yang hasilnya kembali kamu pegang.`:s.src==='usaha'&&c.ppn>(c.pph||0)?'Yang paling banyak kembali datang dari PPN di harga belanjamu, bukan dari PPh usaha.':'Pajakmu sekarang sudah ringan. Begitu gajimu naik, seluruh kenaikannya tetap milikmu.';
   $('barL').textContent=up?'Kembali '+w:'Bayar lebih '+w;$('barA').textContent=big(c.back*k);
   // grafik
   const v=path(s).map(x=>x/J),mx=Math.max(0,...v),mn=Math.min(0,...v),sp=(mx-mn)||1,H=250,p1=26,p2=mn<-.05?26:4,h=H-p1-p2,z=p1+h*mx/sp;
