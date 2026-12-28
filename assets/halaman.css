@@ -1,0 +1,18 @@
+/* Isi halaman partai */
+:root{color-scheme:light;--n:#14284b;--t:#1c2635;--h:#0f7a62;--e:#e6b750;--m:#e6f2ed;--a:#4a5a70;--g:#d5dde8}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:#fff;color:var(--t);font:400 17px/1.6 Barlow,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:700;color:var(--n);line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(42px,7.4vw,76px)}h2{font-size:clamp(33px,4.8vw,48px)}h3{font-size:clamp(23px,2.6vw,28px);line-height:1.1}
+p,ul,ol{margin:0}img,svg{max-width:100%}main a{color:var(--h);text-underline-offset:3px;font-weight:600}
+.b{padding:clamp(44px,6.5vw,88px) max(18px,calc((100vw - 1204px)/2))}.b.m{background:var(--m)}.b.n{background:var(--n);color:#dbe4f0}.b.n h2,.b.n h3{color:#fff}.b.n a{color:#fff}
+.k{max-width:62ch}.jd{display:grid;gap:12px;margin-bottom:clamp(24px,3.4vw,40px)}
+.tb{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:6px;font-weight:600;font-size:18px;text-decoration:none!important;border:2px solid var(--n)}
+main a.tb{color:var(--n);background:#fff}main a.tb.u{background:var(--n);color:#fff}main a.tb.u:hover{background:var(--h);border-color:var(--h)}main a.tb:hover{background:var(--m)}
+.ak{display:flex;flex-wrap:wrap;gap:12px}
+:focus-visible{outline:3px solid var(--h);outline-offset:3px}
+.kepala{background:var(--m);padding-block:clamp(36px,5vw,64px)}.kepala p{margin-top:14px;font-size:19px}
+.isi{display:grid;gap:18px;max-width:68ch}.isi h2{margin-top:26px}.isi h3{margin-top:12px}.isi ul,.isi ol{padding-left:22px;display:grid;gap:8px}
+.catat{font-size:15.5px;color:var(--a);line-height:1.5}.b.n .catat{color:#b9c7da}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 10px 11px 0;border-bottom:1px solid var(--g);vertical-align:top;line-height:1.4}th{font-weight:600;color:var(--n)}td.k2,th.k2{text-align:right;white-space:nowrap;padding-right:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

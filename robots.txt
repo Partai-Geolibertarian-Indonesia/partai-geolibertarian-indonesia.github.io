@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://partai-geolibertarian-indonesia.github.io/sitemap.xml

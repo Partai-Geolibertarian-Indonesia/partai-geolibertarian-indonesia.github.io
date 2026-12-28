@@ -1,5 +1,8 @@
-# Kalkulator Pajak PGI
+# Situs Partai Geolibertarian Indonesia
 
-Hitung PPh dan PPN yang kamu bayar sekarang, lalu lihat berapa yang kembali kalau agenda PGI berlaku penuh.
+Isi situs https://partai-geolibertarian-indonesia.github.io
 
-Buka: https://partai-geolibertarian-indonesia.github.io
+- `/` beranda, `/tentang/`, `/deklarasi/`, `/kebijakan/`, `/tanya-jawab/`, `/kabar/`, `/gabung/`
+- `/kalkulator/` Kalkulator Pajak PGI
+- `/gim/` gim Satu hidup, dua aturan
+- `/agenda/` Agenda PGI, 54 slide

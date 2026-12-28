@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kalkulator Pajak PGI | Partai Geolibertarian Indonesia</title><meta name="description" content="Hitung PPh dan PPN yang kamu bayar sekarang, lalu lihat berapa yang kembali kalau agenda PGI berlaku penuh.">
+<link rel="canonical" href="https://partai-geolibertarian-indonesia.github.io/kalkulator/"><meta property="og:type" content="website"><meta property="og:site_name" content="Partai Geolibertarian Indonesia"><meta property="og:title" content="Kalkulator Pajak PGI | Partai Geolibertarian Indonesia"><meta property="og:description" content="Hitung PPh dan PPN yang kamu bayar sekarang, lalu lihat berapa yang kembali kalau agenda PGI berlaku penuh."><meta property="og:url" content="https://partai-geolibertarian-indonesia.github.io/kalkulator/"><meta property="og:image" content="https://partai-geolibertarian-indonesia.github.io/assets/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14284b"><link rel="icon" type="image/png" href="/assets/ikon-32.png"><link rel="apple-touch-icon" href="/assets/ikon-180.png">
+<link rel="stylesheet" href="/assets/pgi.css"><style>
+:root{color-scheme:dark;--navy:#14284b;--deep:#0d1c37;--paper:#fbfaf4;--ink:#1c2635;--gold:#e6b750;--green:#0f7a62;--mint:#a9dccd;--soft:#c9d4e4;--line:#3a5079}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--navy);color:#fff;font:17px/1.5 Barlow,Arial,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,44px)}
+p{margin:0}
+a{color:inherit}
+.band{padding:clamp(32px,5vw,64px) max(5vw,18px)}
+.in{max-width:1120px;margin:auto}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{padding:0 max(5vw,18px) clamp(32px,5vw,64px)}
+.logo{display:flex;align-items:center;gap:12px;padding-top:18px;margin-bottom:20px;font-weight:600;font-size:16px}
+.logo img{flex:none;width:72px;height:auto;aspect-ratio:522/423;padding:5px 6px;border-radius:9px;background:#fff}
+h1{font-size:clamp(38px,7vw,60px)}
+.sub b{color:#fff}
+.sub{color:var(--soft);max-width:60ch;margin-top:10px}
+.chips{display:flex;gap:8px;overflow-x:auto;margin:20px calc(-1*max(5vw,18px)) 0;padding:3px max(5vw,18px);scrollbar-width:none}
+.chips button{flex:none;min-height:44px;padding:0 16px;border:1.5px solid var(--line);border-radius:22px;background:none;cursor:pointer;font-weight:500}
+.chips button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--deep);font-weight:700}
+.duo{display:grid;gap:28px;margin-top:24px}
+@media(min-width:860px){.duo{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:start}.slip{position:sticky;top:24px}}
+.f{margin-bottom:24px}
+.f>label,.lg{display:block;font-weight:600;margin-bottom:8px}
+.f small{display:block;color:var(--soft);font-size:15px;line-height:1.4;margin-top:8px}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;border:1.5px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{min-height:46px;border:0;background:none;cursor:pointer;font-weight:500;padding:0 6px}
+.seg button+button{border-left:1.5px solid var(--line)}
+.seg button[aria-pressed=true]{background:#fff;color:var(--navy);font-weight:700}
+.rp{display:flex;align-items:center;background:var(--deep);border:1.5px solid var(--line);border-radius:10px;padding:0 14px}
+.rp span{color:var(--soft)}
+.rp input{flex:1;width:100%;min-height:52px;border:0;background:none;font-size:24px;font-weight:700;padding:0 8px;outline:0;font-variant-numeric:tabular-nums}
+.rp:focus-within{border-color:var(--gold)}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--gold);display:block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+select{width:100%;min-height:50px;border-radius:10px;border:1.5px solid var(--line);background:var(--deep);padding:0 12px}
+.ck{display:flex;gap:12px;align-items:flex-start;cursor:pointer;min-height:44px;font-weight:500}
+.ck input{width:22px;height:22px;flex:none;margin:2px 0 0;accent-color:var(--gold)}
+details{border-top:1.5px solid var(--line)}
+details summary{cursor:pointer;min-height:54px;display:flex;align-items:center;justify-content:space-between;font-weight:600;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";font-size:26px;font-weight:500;color:var(--gold)}
+details[open] summary::after{content:"\2212"}
+details>div{padding:4px 0 6px}
+[hidden]{display:none!important}
+</style>
+<a class="s-lewat" href="#isi">Langsung ke isi</a>
+<header class="s-top" id="s-top"><div class="s-baris"><a class="s-merek" href="/"><img src="/assets/lambang.webp" width="658" height="582" alt=""><span>Partai Geolibertarian<br>Indonesia</span></a>
+<button class="s-menu" id="s-menu" type="button" aria-expanded="false" aria-controls="s-nav">Menu</button>
+<nav class="s-nav" id="s-nav" aria-label="Menu utama"><a href="/tentang/">Tentang</a><a href="/deklarasi/">Deklarasi</a><a href="/kebijakan/">Kebijakan</a><a href="/agenda/">Agenda</a><a href="/kalkulator/" aria-current=page>Kalkulator</a><a href="/gim/">Gim</a><a href="/tanya-jawab/">Tanya jawab</a><a href="/kabar/">Kabar</a><a class="s-gabung" href="/gabung/">Gabung</a></nav></div></header>
+<div class="top" id="isi"><div class="in" style="padding-top:clamp(28px,5vw,52px)">
+  <h1>Kalkulator Pajak PGI</h1>
+  <p class="sub"><b>Berapa pajakmu yang bisa kembali?</b> Masukkan penghasilan dan belanjamu. Struknya menghitung pajak yang kamu bayar sekarang, lalu kembaliannya kalau agenda PGI berlaku penuh.</p>
+  <div class="chips" id="chips" role="group" aria-label="Contoh siap pakai"></div>
+
+  <div class="duo">
+    <form id="form">
+      <div class="f"><span class="lg">Sumber penghasilan</span>
+        <div class="seg" id="src" role="group" aria-label="Sumber penghasilan"><button type="button" data-v="gaji">Gaji</button><button type="button" data-v="usaha">Usaha</button><button type="button" data-v="belum">Belum kerja</button></div></div>
+
+      <div class="f" id="fGaji"><label for="gaji">Gaji kotor sebulan</label>
+        <div class="rp"><span>Rp</span><input id="gaji" inputmode="numeric" autocomplete="off"></div>
+        <input type="range" id="gajiR" min="0" max="60000000" step="500000" aria-label="Geser gaji sebulan">
+        <label class="ck" id="fDtp"><input type="checkbox" id="dtp"><span>PPh-ku sudah ditanggung pemerintah<small style="margin-top:2px">Untuk sebagian pekerja bergaji sampai Rp10 juta. Pemerintah berencana memperluasnya ke semua sektor pada 2027.</small></span></label></div>
+
+      <div class="f" id="fOmzet"><label for="omzet">Omzet usaha sebulan</label>
+        <div class="rp"><span>Rp</span><input id="omzet" inputmode="numeric" autocomplete="off"></div>
+        <input type="range" id="omzetR" min="0" max="400000000" step="1000000" aria-label="Geser omzet sebulan">
+        <small id="umkm">UMKM perorangan: PPh 0,5% dari omzet di atas Rp500 juta setahun.</small></div>
+
+      <div class="f two" id="fStatus"><div><label class="lg" for="kawin">Status</label><select id="kawin"><option value="0">Lajang</option><option value="1">Menikah</option></select></div>
+        <div><label class="lg" for="tang">Tanggungan</label><select id="tang"><option value="0">0 orang</option><option value="1">1 orang</option><option value="2">2 orang</option><option value="3">3 orang</option></select></div></div>
+
+      <div class="f"><label for="belanja">Belanja kena PPN sebulan</label>
+        <div class="rp"><span>Rp</span><input id="belanja" inputmode="numeric" autocomplete="off"></div>
+        <input type="range" id="belanjaR" min="0" max="30000000" step="250000" aria-label="Geser belanja sebulan">
+        <small>Pulsa, baju, sabun, skincare, jajanan kemasan. Jangan masukkan beras, sekolah, dokter, dan makan di restoran, karena tidak kena PPN.</small></div>
+
+      <details id="dTanah"><summary>Punya tanah lain atau sawah?</summary><div>
+        <div class="f"><label for="tanah">Nilai tanahnya, tanpa bangunan</label><div class="rp"><span>Rp</span><input id="tanah" inputmode="numeric" autocomplete="off"></div><small>Rumah utama keluarga bebas LVT, jadi jangan dimasukkan. Sawah dan kebun diisi di bawah.</small></div>
+        <div class="f"><label for="luas">Sawah atau kebun yang kamu garap: <b id="luasT"></b></label><input type="range" id="luas" min="0" max="10" step="0.1"><small id="luasN"></small></div>
+        <div class="f" id="fHa" hidden><label for="ha">Nilai tanah per hektare</label><div class="rp"><span>Rp</span><input id="ha" inputmode="numeric" autocomplete="off"></div><small>Rp300 juta adalah rata-rata kasar nasional. Ganti dengan harga di daerahmu.</small></div>
+        <div class="f"><label for="pbb">Semua PBB yang kamu bayar setahun</label><div class="rp"><span>Rp</span><input id="pbb" inputmode="numeric" autocomplete="off"></div><small>Termasuk PBB rumah utama. PBB dilebur ke LVT.</small></div>
+      </div></details>
+      <details id="dAsumsi" style="border-bottom:1.5px solid var(--line)"><summary>Ubah asumsi</summary><div>
+        <div class="f"><label for="lolos">Harga turun sebesar <b id="lolosT"></b> dari PPN yang dihapus</label><input type="range" id="lolos" min="0" max="100" step="5"><small>Penjual belum tentu menurunkan harga penuh. Di Jerman pada 2020, sekitar 70% potongan PPN sampai ke pembeli.</small></div>
+        <div class="f"><span class="lg">Tarif LVT, dari sewa tanah</span><div class="seg" id="tau" role="group" aria-label="Tarif LVT"><button type="button" data-v="60">60%, tahun ke-8</button><button type="button" data-v="80">80%, paling tinggi</button></div></div>
+        <label class="ck f"><input type="checkbox" id="thr"><span>Hitung THR satu bulan gaji</span></label>
+      </div></details>
+    </form>
+
+<style>
+.slip{--z:14px;background:var(--paper);color:var(--ink);padding:34px clamp(18px,4vw,30px) 36px;font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-size:15px;line-height:1.45;-webkit-mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) top/var(--z) 51% repeat-x,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/var(--z) 51% repeat-x;mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) top/var(--z) 51% repeat-x,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/var(--z) 51% repeat-x}
+.slip .hd{text-align:center;font-weight:600;font-size:17px}
+.slip .seg{border-color:#b9bcae;margin:14px 0 6px;font-family:Barlow,Arial,sans-serif;font-size:16px}
+.slip .seg button+button{border-color:#b9bcae}
+.slip .seg button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.gr{border-top:2px dashed #a8ab9c;padding:12px 0 10px}
+.gr b{display:block;font-weight:600;margin-bottom:4px}
+.r{display:flex;justify-content:space-between;gap:14px}
+.r span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+.r.t{font-weight:600;border-top:1px solid #a8ab9c;margin-top:6px;padding-top:6px}
+.back{border-top:4px double var(--ink);padding-top:14px;text-align:center}
+.back p:first-child{font-weight:600}
+.amt{font:700 clamp(52px,13vw,76px)/1 "Barlow Condensed","Arial Narrow",Arial,sans-serif;color:var(--green);margin:4px 0 6px;white-space:nowrap}
+.neg .amt{color:#a8371f}
+.note{font-family:Barlow,Arial,sans-serif;font-size:16px;line-height:1.4;max-width:36ch;margin:0 auto}
+.cp{width:100%;min-height:50px;margin-top:18px;border:0;border-radius:10px;background:var(--navy);color:#fff;font:600 17px Barlow,Arial,sans-serif;cursor:pointer}
+</style>
+    <section class="slip" id="slip" aria-live="polite" aria-label="Struk hasil hitungan">
+      <p class="hd">Struk pajakmu</p>
+      <div class="seg" id="per" role="group" aria-label="Rentang waktu"><button type="button" data-v="1">Sebulan</button><button type="button" data-v="12">Setahun</button><button type="button" data-v="120">10 tahun</button></div>
+      <div class="gr"><b>Kamu bayar sekarang</b><div id="now"></div></div>
+      <div class="gr"><b>Kalau agenda PGI berlaku penuh</b><div id="then"></div></div>
+      <div class="back" id="back"><p id="backL"></p><p class="amt" id="amt"></p><p class="note" id="note"></p></div>
+      <button type="button" class="cp" id="copy">Salin hasilnya</button>
+    </section>
+  </div>
+</div></div>
+
+<style>
+.when{background:var(--green)}
+.when p.l{max-width:62ch;margin-top:10px}
+.cols{position:relative;height:250px;margin-top:34px}
+.cols i{position:absolute;background:var(--paper);border-radius:3px 3px 0 0}
+.cols i.m{background:#f0a78f;border-radius:0 0 3px 3px}
+.cols span{position:absolute;text-align:center;font-size:14px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cols hr{position:absolute;left:0;right:0;margin:0;border:0;border-top:2px solid var(--mint)}
+.yrs{display:grid;grid-template-columns:repeat(10,1fr);text-align:center;font-size:14px;margin-top:6px}
+.key{display:grid;gap:14px 32px;margin-top:26px}
+@media(min-width:760px){.key{grid-template-columns:repeat(3,1fr)}}
+.key b{display:block;font:700 26px/1.1 "Barlow Condensed","Arial Narrow",Arial,sans-serif}
+</style>
+<section class="band when"><div class="in">
+  <h2>Uangnya kembali bertahap</h2>
+  <p class="l">Uang yang kembali padamu tiap tahun, dalam juta rupiah. Tahun ke-1 dihitung sejak PGI memimpin eksekutif dan legislatif.</p>
+  <div class="cols" id="cols" role="img"></div>
+  <div class="yrs" id="yrs" aria-hidden="true"></div>
+  <div class="key"><p><b>Tahun ke-4</b>PPN menjadi 0% di skenario dasar.</p><p><b>Sekitar tahun ke-8</b>PPh pekerja dan UMKM menjadi 0%. Peluangnya 58% tercapai di tahun ke-10.</p><p><b>Rem otomatis</b>Kalau uang negara belum cukup, pajak turun lebih pelan. Jadwal ini simulasi.</p></div>
+</div></section>
+
+<style>
+.lim{background:var(--paper);color:var(--ink)}
+.g2{display:grid;gap:36px}
+@media(min-width:860px){.g2{grid-template-columns:1fr 1fr;gap:64px}}
+.lim ul{list-style:none;margin:18px 0 0;padding:0}
+.lim li{padding:14px 0;border-top:1px solid #cfd0c4}
+.lim li b{display:block}
+</style>
+<section class="band lim"><div class="in g2">
+  <div><h2>Yang belum masuk hitungan</h2><ul>
+    <li><b>Harga BBM, listrik, dan elpiji</b>Subsidi barang diganti dividen tunai, jadi harganya bisa naik. Ini mengurangi uang yang kembali.</li>
+    <li><b>Dividen dan voucher</b>Untuk warga rentan ada dividen tunai dan voucher sekolah serta kesehatan. Ini menambah yang kamu terima.</li>
+    <li><b>Aturan pajak 2027</b>Pemerintah berencana menaikkan batas gaji bebas pajak (PTKP), tetapi angkanya belum terbit. Kalau naik, PPh-mu sekarang ikut turun.</li>
+    <li><b>Iuran JHT dan pensiun</b>Belum dikurangkan dari gaji, jadi PPh aslimu bisa sedikit lebih kecil.</li>
+  </ul></div>
+  <div><h2>Cara menghitungnya</h2><ul>
+    <li><b>PPh gaji</b>Gaji setahun dikurangi biaya jabatan 5% (paling besar Rp6 juta) dan PTKP mulai Rp54 juta, lalu tarif 5% sampai 35%. <a href="https://ortax.org/menagih-kenaikan-penghasilan-tidak-kena-pajak" target="_blank" rel="noopener">Aturan PTKP</a></li>
+    <li><b>PPh UMKM</b>0,5% dari omzet di atas Rp500 juta setahun, sampai omzet Rp4,8 miliar. <a href="https://www.pajak.go.id/en/node/119950" target="_blank" rel="noopener">PP 20/2026</a></li>
+    <li><b>PPN</b>Tarif efektif 11%, sudah termasuk di harga. Jadi PPN-nya belanja dikali 11/111. <a href="https://news.ddtc.co.id/berita/nasional/1824805/efek-dpp-nilai-lain-1112-ppn-rp9998-triliun-tak-dipungut-pada-2027" target="_blank" rel="noopener">DDTCNews</a></li>
+    <li><b>LVT</b>Nilai tanah dikali 5% sebagai sewa setahun, lalu dikali tarif LVT. Di tarif 60%, hasilnya 3% dari nilai tanah.</li>
+    <li><b>Sawah dan kebun</b>Dua hektare pertama yang digarap sendiri bebas, kelebihannya kena. Batasnya mengikuti <a href="https://api-law.crpg.info/peraturan/uu/19/2013/pasal/12" target="_blank" rel="noopener">UU 19/2013</a>.</li>
+    <li><b>Harga setelah PPN dihapus</b>Memakai 70%, dari <a href="https://doi.org/10.1007/s10797-023-09824-7" target="_blank" rel="noopener">Fuest, Neumeier, dan Stöhlker</a>.</li>
+  </ul></div>
+</div></section>
+
+<style>
+.go{background:var(--deep)}
+.lk{display:grid;gap:12px;margin-top:22px}
+@media(min-width:760px){.lk{grid-template-columns:1.4fr 1fr}}
+.lk a{display:flex;flex-direction:column;justify-content:center;min-height:92px;padding:16px 22px;border-radius:12px;text-decoration:none;background:var(--gold);color:var(--deep);font-size:16px}
+.lk a+a{background:none;color:#fff;border:1.5px solid var(--line)}
+.lk b{font:700 27px/1.15 "Barlow Condensed","Arial Narrow",Arial,sans-serif}
+.ft{color:var(--soft);font-size:15px;margin-top:28px;max-width:75ch}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--gold);color:var(--deep);display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;padding:6px max(5vw,18px);text-decoration:none;font-weight:600;transform:translateY(110%);visibility:hidden;transition:transform .2s,visibility .2s}
+.bar.on{transform:none;visibility:visible}
+.bar b{font:700 28px/1 "Barlow Condensed","Arial Narrow",Arial,sans-serif;white-space:nowrap}
+@media(min-width:860px){.bar{display:none}}
+</style>
+<style>@media(max-width:859px){.s-kaki{padding-bottom:112px}}</style><div class="band go"><div class="in">
+  <h2>Mau lihat hitungan negaranya?</h2>
+  <div class="lk"><a href="/agenda/"><b>Baca Agenda PGI</b><span>Pajak, belanja negara, dividen, Geo-Waqf, dan risikonya</span></a><a href="https://www.instagram.com/geolibertarian.id/" target="_blank" rel="noopener"><b>@geolibertarian.id</b><span>Tanya atau bantah lewat DM</span></a></div>
+  <p class="ft">Perkiraan untuk bahan diskusi, bukan hitungan pajak resmi. Angka yang kamu ketik hanya dihitung di HP atau komputermu dan tidak dikirim ke PGI. PGI adalah partai dalam pembentukan yang sedang menghimpun calon pendiri. Aturan pajak per 26 Desember 2026.</p>
+</div></div>
+<footer class="s-kaki"><div><div class="s-kol"><div class="s-id"><img src="/assets/lambang.webp" width="658" height="582" alt="Lambang PGI: obor emas di atas gunung hijau"><p>Birokrasi ringkas, ekonomi bebas, rakyat sejahtera.</p><p>PGI adalah partai dalam pembentukan. PGI belum berbadan hukum dan belum menjadi peserta pemilu.</p></div>
+<div><h2>Partai</h2><a href="/tentang/">Tentang PGI</a><a href="/deklarasi/">Deklarasi</a><a href="/kebijakan/">Kebijakan</a><a href="/tanya-jawab/">Tanya jawab</a></div>
+<div><h2>Coba sendiri</h2><a href="/kalkulator/">Kalkulator Pajak PGI</a><a href="/gim/">Gim Satu hidup, dua aturan</a><a href="/agenda/">Agenda PGI</a></div>
+<div><h2>Hubungi</h2><a href="/gabung/">Cara bergabung</a><a href="/kabar/">Kabar</a><a href="https://www.instagram.com/geolibertarian.id/" target="_blank" rel="noopener">@geolibertarian.id</a></div></div>
+<p class="s-hak">Situs ini tidak memasang pelacak, tidak meminta data pribadi, dan tidak menerima sumbangan. <a href="/tentang/#privasi" style="color:#fff">Soal privasi</a></p></div></footer>
+<script src="/assets/pgi.js"></script>
+<a class="bar" id="bar" href="#slip"><span id="barL"></span><b id="barA"></b></a>
+
+<script>
+{
+const $=i=>document.getElementById(i),J=1e6;
+const DEF={src:'gaji',gaji:12*J,omzet:60*J,kawin:0,tang:0,belanja:5*J,tanah:0,luas:0,ha:300*J,pbb:0,dtp:false,thr:true,lolos:70,tau:60,per:12,chip:2};
+const P=[['Mahasiswa',{src:'belum',belanja:1*J}],['Lulusan baru',{src:'gaji',gaji:5*J,belanja:2*J}],['Karyawan',{src:'gaji',gaji:12*J,belanja:5*J}],['Pemilik toko',{src:'usaha',omzet:80*J,belanja:6*J,kawin:1,tang:2}],['Petani',{src:'usaha',omzet:5*J,belanja:1.5*J,kawin:1,tang:2,luas:.7,pbb:.1*J}],['Punya tanah kosong',{src:'gaji',gaji:20*J,belanja:8*J,kawin:1,tang:1,tanah:2000*J,pbb:2*J}]];
+let S={...DEF};
+
+// hitungan
+const pph21=b=>{let k=Math.floor(Math.max(0,b)/1000)*1000,t=0,a=0;for(const [u,r] of [[60*J,.05],[250*J,.15],[500*J,.25],[5000*J,.30],[1/0,.35]]){if(k>a)t+=(Math.min(k,u)-a)*r;a=u}return t};
+const calc=s=>{
+  let pph=0,inc=0;
+  if(s.src==='gaji'){inc=s.gaji*(s.thr?13:12);pph=pph21(inc-Math.min(inc*.05,6*J)-(54+4.5*(s.kawin+s.tang))*J);if(s.dtp&&s.gaji<=10*J)pph=0}
+  if(s.src==='usaha'){inc=s.omzet*12;pph=inc>4800*J?null:Math.max(0,inc-500*J)*.005}
+  const ppn=s.belanja*12*11/111,pbb=s.pbb,sewa=(s.tanah+Math.max(0,s.luas-2)*s.ha)*.05,lvt=sewa*s.tau/100,tahan=ppn*(1-s.lolos/100),p=pph||0;
+  return{inc,pph,ppn,pbb,lvt,sewa,tahan,now:p+ppn+pbb,then:lvt+tahan,back:p+ppn+pbb-lvt-tahan}};
+const PPN=[1,.730,.362,0,0,0,0,0,0,0],PPH=[1,1,1,.927,.645,.401,.166,0,0,0];
+const path=s=>{const c=calc(s);return PPN.map((q,i)=>{const t=i+1,ph=Math.min(1,i/7),tau=t<=8?.6:Math.min(s.tau/100,.6+.03*(t-8));return(c.pph||0)*(1-PPH[i])+c.ppn*(1-q)*s.lolos/100+(t>1?c.pbb:0)-c.sewa*tau*ph})};
+
+// tampilan
+const f0=n=>Math.round(n).toLocaleString('id-ID');
+const rp=n=>(n<0?'\u2212':'')+'Rp'+f0(Math.round(Math.abs(n)/1000)*1000);
+const big=n=>{const a=Math.abs(n);return a>=1e9?'Rp'+(a/1e9).toLocaleString('id-ID',{maximumFractionDigits:2})+' miliar':a>=J?'Rp'+(a/J).toLocaleString('id-ID',{maximumFractionDigits:a<100*J?1:0})+' juta':'Rp'+f0(Math.round(a/1000))+' ribu'};
+const row=(a,b,t)=>`<div class="r${t?' t':''}"><span>${a}</span><span>${b}</span></div>`;
+const PER={1:'sebulan',12:'setahun',120:'dalam 10 tahun'};
+function draw(){
+  const s=S,c=calc(s),k=s.per/12,up=c.back>=-500,w=PER[s.per];
+  for(const i of['gaji','omzet','belanja','tanah','pbb','ha']){const e=$(i);if(document.activeElement!==e||+e.value.replace(/\D/g,'')!==s[i])e.value=f0(s[i]);const r=$(i+'R');if(r)r.value=s[i]}
+  $('kawin').value=s.kawin;$('tang').value=s.tang;$('dtp').checked=s.dtp;$('thr').checked=s.thr;$('lolos').value=s.lolos;$('lolosT').textContent=s.lolos+'%';
+  const ha=x=>x.toLocaleString('id-ID',{maximumFractionDigits:1})+' hektare',lebih=Math.max(0,s.luas-2);$('luas').value=s.luas;$('luasT').textContent=ha(s.luas);$('fHa').hidden=!lebih;$('luasN').textContent=lebih?`Dua hektare pertama bebas. Yang kena LVT ${ha(lebih)}.`:'Dua hektare pertama tiap keluarga petani bebas LVT.';
+  for(const g of['src','tau','per'])for(const b of $(g).children)b.setAttribute('aria-pressed',String(b.dataset.v===String(s[g])));
+  [...$('chips').children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===s.chip)));
+  $('fGaji').hidden=$('fStatus').hidden=s.src!=='gaji';$('fOmzet').hidden=s.src!=='usaha';$('fDtp').hidden=s.gaji>10*J;
+  $('umkm').textContent=c.pph===null?'Omzetmu di atas Rp4,8 miliar setahun. Pajaknya dihitung dari laba, jadi PPh-nya tidak dihitung di sini.':'UMKM perorangan: PPh 0,5% dari omzet di atas Rp500 juta setahun.';
+  $('now').innerHTML=(s.src!=='belum'?row('PPh',c.pph===null?'tidak dihitung':rp(c.pph*k)):'')+row('PPN di harga belanja',rp(c.ppn*k))+(c.pbb?row('PBB',rp(c.pbb*k)):'')+row('Jumlah',rp(c.now*k),1);
+  $('then').innerHTML=(s.src!=='belum'?row('PPh','Rp0'):'')+row('PPN','Rp0')+(c.lvt?row(s.tanah?'LVT tanah lain':'LVT sawah di atas 2 ha',rp(c.lvt*k)):row(s.luas?'LVT rumah dan sawah':'LVT rumah utama','Rp0'))+row('Harga yang belum turun',rp(c.tahan*k))+row('Jumlah',rp(c.then*k),1);
+  $('back').className='back'+(up?'':' neg');
+  $('backL').textContent=(up?'Kembali ke kamu ':'Kamu bayar lebih ')+w;
+  $('amt').textContent=big(c.back*k);
+  const hari=c.inc&&s.src==='gaji'?Math.round(c.back/(c.inc/(s.thr?13:12))*22):0;
+  $('note').textContent=!up&&!s.tanah&&s.luas>2?'Yang kena hanya kelebihan di atas dua hektare. Dividen kerja untuk keluarga rentan belum dihitung di sini.':!up?'Tanah selain rumah utama kena LVT, dipakai atau tidak. Tanahnya perlu disewakan, dipakai usaha, atau dijual ke yang mau memakai.':s.src==='belum'?'Belum punya gaji pun kamu sudah membayar pajak setiap kali belanja.':hari>0?`Setara ${hari} hari kerja setahun yang hasilnya kembali kamu pegang.`:s.src==='usaha'&&c.ppn>(c.pph||0)?'Yang paling banyak kembali datang dari PPN di harga belanjamu, bukan dari PPh usaha.':'Pajakmu sekarang sudah kecil, jadi kembaliannya juga kecil.';
+  $('barL').textContent=up?'Kembali '+w:'Bayar lebih '+w;$('barA').textContent=big(c.back*k);
+  // grafik
+  const v=path(s).map(x=>x/J),mx=Math.max(0,...v),mn=Math.min(0,...v),sp=(mx-mn)||1,H=250,p1=26,p2=mn<-.05?26:4,h=H-p1-p2,z=p1+h*mx/sp;
+  const lb=x=>{const a=Math.abs(x);return(x<-.05?'\u2212':'')+(a<.05?'0':a.toLocaleString('id-ID',{maximumFractionDigits:a<10?1:0}))};
+  $('cols').innerHTML=v.map((x,i)=>{const q=Math.abs(x)/sp*h,neg=x<-.05;return`<i class="${neg?'m':''}" style="left:${i*10+1.4}%;width:7.2%;height:${Math.max(q,2)}px;top:${neg?z:z-Math.max(q,2)}px"></i><span style="left:${i*10}%;width:10%;top:${neg?z+q+3:z-q-23}px">${lb(x)}</span>`}).join('')+`<hr style="top:${z}px">`;
+  $('cols').setAttribute('aria-label','Uang yang kembali per tahun, juta rupiah: '+v.map((x,i)=>`tahun ke-${i+1} ${lb(x)}`).join(', '));
+}
+const set=(o,keep)=>{S={...S,...o};if(!keep)S.chip=-1;draw()};
+
+$('chips').innerHTML=P.map(p=>`<button type="button">${p[0]}</button>`).join('');
+[...$('chips').children].forEach((b,i)=>b.onclick=()=>{S={...DEF,per:S.per,lolos:S.lolos,tau:S.tau,...P[i][1],chip:i};if(S.tanah||S.luas)$('dTanah').open=true;draw()});
+$('yrs').innerHTML=Array.from({length:10},(_,i)=>`<span>${i?i+1:'Th 1'}</span>`).join('');
+for(const i of['gaji','omzet','belanja','tanah','pbb','ha']){
+  const e=$(i);
+  e.oninput=()=>{const d=e.value.replace(/\D/g,'').slice(0,13);e.value=d?f0(+d):'';set({[i]:+d})};
+  e.onblur=()=>draw();
+  const r=$(i+'R');if(r)r.oninput=()=>set({[i]:+r.value});
+}
+$('kawin').onchange=e=>set({kawin:+e.target.value});
+$('tang').onchange=e=>set({tang:+e.target.value});
+$('dtp').onchange=e=>set({dtp:e.target.checked});
+$('thr').onchange=e=>set({thr:e.target.checked});
+$('luas').oninput=e=>set({luas:+e.target.value});
+$('lolos').oninput=e=>set({lolos:+e.target.value},1);
+for(const [g,num,keep] of[['src',0,0],['tau',1,1],['per',1,1]])for(const b of $(g).children)b.onclick=()=>set({[g]:num?+b.dataset.v:b.dataset.v},keep);
+$('form').onsubmit=e=>e.preventDefault();
+$('copy').onclick=async e=>{
+  const c=calc(S),k=S.per/12,w=PER[S.per],b=e.currentTarget;
+  const t=`Kalkulator Pajak PGI: ${w} aku bayar pajak sekitar ${big(c.now*k)}. Di agenda PGI, ${c.back>=0?big(c.back*k)+' kembali ke aku':'aku bayar '+big(c.back*k)+' lebih banyak karena punya tanah lain'}. Hitung punyamu di link bio @geolibertarian.id`;
+  try{await navigator.clipboard.writeText(t);b.textContent='Tersalin'}catch{b.textContent='Tidak bisa menyalin, ambil tangkapan layar'}
+  setTimeout(()=>b.textContent='Salin hasilnya',2200)};
+new IntersectionObserver(([x])=>$('bar').classList.toggle('on',!x.isIntersecting&&x.boundingClientRect.top>0),{threshold:0,rootMargin:'0px 0px -35% 0px'}).observe($('back'));
+
+draw();
+}
+</script>
+</body>
+</html>
